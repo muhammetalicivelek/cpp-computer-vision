@@ -1,0 +1,5 @@
+**/build/
+**/pipeline
+**/pipeline.exe
+**/output/*.bmp
+*.o
